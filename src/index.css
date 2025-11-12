@@ -1,0 +1,313 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color: #f9fbfd;
+  overflow-x: hidden;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* Quill Editor Styles */
+.ql-container {
+  font-size: 14px;
+  font-family: 'Outfit', sans-serif;
+}
+
+/* Font size styles for Quill */
+.ql-size-8px,
+.ql-editor .ql-size-8px { font-size: 8px !important; }
+.ql-size-10px,
+.ql-editor .ql-size-10px { font-size: 10px !important; }
+.ql-size-12px,
+.ql-editor .ql-size-12px { font-size: 12px !important; }
+.ql-size-14px,
+.ql-editor .ql-size-14px { font-size: 14px !important; }
+.ql-size-16px,
+.ql-editor .ql-size-16px { font-size: 16px !important; }
+.ql-size-18px,
+.ql-editor .ql-size-18px { font-size: 18px !important; }
+.ql-size-20px,
+.ql-editor .ql-size-20px { font-size: 20px !important; }
+.ql-size-24px,
+.ql-editor .ql-size-24px { font-size: 24px !important; }
+.ql-size-28px,
+.ql-editor .ql-size-28px { font-size: 28px !important; }
+.ql-size-32px,
+.ql-editor .ql-size-32px { font-size: 32px !important; }
+.ql-size-36px,
+.ql-editor .ql-size-36px { font-size: 36px !important; }
+.ql-size-48px,
+.ql-editor .ql-size-48px { font-size: 48px !important; }
+
+/* Font size increase/decrease buttons */
+.ql-font-size-increase:hover,
+.ql-font-size-decrease:hover {
+  background-color: #f0f0f0 !important;
+  border-radius: 3px;
+}
+
+.ql-font-size-increase svg,
+.ql-font-size-decrease svg {
+  stroke: currentColor;
+  stroke-width: 2;
+  width: 14px;
+  height: 14px;
+}
+
+/* Font styles for Quill editor */
+.ql-font-arial,
+.ql-editor .ql-font-arial {
+  font-family: Arial, sans-serif;
+}
+
+.ql-font-helvetica,
+.ql-editor .ql-font-helvetica {
+  font-family: Helvetica, Arial, sans-serif;
+}
+
+.ql-font-times-new-roman,
+.ql-editor .ql-font-times-new-roman {
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.ql-font-courier-new,
+.ql-editor .ql-font-courier-new {
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.ql-font-georgia,
+.ql-editor .ql-font-georgia {
+  font-family: Georgia, serif;
+}
+
+.ql-font-verdana,
+.ql-editor .ql-font-verdana {
+  font-family: Verdana, Geneva, sans-serif;
+}
+
+.ql-font-tahoma,
+.ql-editor .ql-font-tahoma {
+  font-family: Tahoma, Geneva, sans-serif;
+}
+
+.ql-font-trebuchet-ms,
+.ql-editor .ql-font-trebuchet-ms {
+  font-family: 'Trebuchet MS', Helvetica, sans-serif;
+}
+
+.ql-font-comic-sans-ms,
+.ql-editor .ql-font-comic-sans-ms {
+  font-family: 'Comic Sans MS', cursive;
+}
+
+.ql-font-impact,
+.ql-editor .ql-font-impact {
+  font-family: Impact, Charcoal, sans-serif;
+}
+
+.ql-font-lucida-console,
+.ql-editor .ql-font-lucida-console {
+  font-family: 'Lucida Console', Monaco, monospace;
+}
+
+.ql-font-palatino,
+.ql-editor .ql-font-palatino {
+  font-family: Palatino, 'Palatino Linotype', serif;
+}
+
+.ql-font-garamond,
+.ql-editor .ql-font-garamond {
+  font-family: Garamond, serif;
+}
+
+.ql-font-bookman,
+.ql-editor .ql-font-bookman {
+  font-family: Bookman, 'Bookman Old Style', serif;
+}
+
+.ql-font-courier,
+.ql-editor .ql-font-courier {
+  font-family: Courier, monospace;
+}
+
+
+.ql-editor {
+  min-height: 29.7cm;
+  padding: 2cm;
+  background: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.ql-editor:focus {
+  outline: none;
+}
+
+.ql-toolbar {
+  border: none !important;
+  background: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 0 !important;
+  position: relative !important;
+  z-index: 30 !important;
+}
+
+/* Fixed toolbar styling */
+.sticky .ql-toolbar {
+  border-radius: 0 !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Custom styles for image and shape elements */
+.custom-image-wrapper {
+  position: relative;
+  display: inline-block;
+  margin: 10px;
+}
+
+.custom-image {
+  max-width: 100%;
+  border: 2px solid transparent;
+  cursor: move;
+}
+
+.custom-image:hover {
+  border-color: #4285f4;
+}
+
+.resize-handle {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background: #4285f4;
+  border: 2px solid white;
+  border-radius: 50%;
+  cursor: nwse-resize;
+}
+
+.canvas-container {
+  position: relative;
+  background: white;
+  cursor: crosshair;
+}
+
+/* Image crop modal */
+.ReactCrop__crop-selection {
+  border: 2px solid #4285f4;
+}
+
+.ReactCrop__drag-handle {
+  background-color: #4285f4;
+}
+
+/* Page break styling */
+.page-break {
+  page-break-after: always;
+  break-after: page;
+}
+
+/* Page container styling */
+.page-container {
+  min-height: 29.7cm;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+/* Table styles for Quill editor */
+.ql-editor table {
+  border-collapse: collapse;
+  margin: 10px 0;
+  width: 100%;
+  table-layout: fixed;
+  border: 1px solid #ccc;
+}
+
+.ql-editor table td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  min-width: 100px;
+  position: relative;
+  vertical-align: top;
+  cursor: text;
+}
+
+.ql-editor table td:focus {
+  outline: 2px solid #4285f4;
+  outline-offset: -2px;
+  background-color: #f9f9f9;
+}
+
+.ql-editor table th {
+  border: 1px solid #ccc;
+  padding: 8px;
+  min-width: 100px;
+  position: relative;
+  vertical-align: top;
+  font-weight: bold;
+  background-color: #f5f5f5;
+  cursor: text;
+}
+
+.ql-editor table th:focus {
+  outline: 2px solid #4285f4;
+  outline-offset: -2px;
+  background-color: #e8e8e8;
+}
+
+.ql-editor table .selected {
+  background-color: #e3f2fd;
+}
+
+.ql-editor table .selected::before {
+  z-index: 1;
+  position: absolute;
+  left: -1px;
+  right: -1px;
+  top: -1px;
+  bottom: -1px;
+  border: 2px solid #4285f4;
+  pointer-events: none;
+}
+
+/* Table button styling */
+.ql-toolbar .ql-table::before {
+  content: '⊞';
+  font-size: 18px;
+  line-height: 1;
+}
+
+.ql-toolbar button.ql-table {
+  width: 28px;
+  height: 24px;
+}
+
